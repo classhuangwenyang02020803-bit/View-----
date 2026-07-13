@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>夜韻餐酒館 Nocturne Bistro | 頂級品酩與法式味蕾饗宴</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- 自訂品牌樣式 (替換 Bootstrap 預設配色) -->
+    <link rel="stylesheet" href="css/bistro.css">
+</head>
+
+<body class="bg-brand-dark text-brand-light">
+
+    <!-- Section 1｜社群連結與頂部資訊 -->
+    <section id="s01-topbar" class="bg-brand-darker py-2 border-bottom-brand wow animate__animated animate__fadeInDown">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="contact-info small text-brand-muted">
+                <i class="fa-solid fa-phone me-2"></i> 02-2345-6789
+                <span class="mx-2">|</span>
+                <i class="fa-solid fa-clock me-2"></i> 營業時間：18:00 - 02:00
+            </div>
+            <div class="social-links">
+                <a href="#" class="text-brand-gold me-3"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="text-brand-gold me-3"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="text-brand-gold"><i class="fa-brands fa-line"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2｜Navbar 選單 -->
+    <nav id="s02-navbar" class="navbar navbar-expand-lg bg-brand-dark sticky-top wow animate__animated animate__fadeInDown" data-wow-delay="0.2s">
+        <div class="container">
+            <a class="navbar-brand text-brand-gold fw-bold fs-3" href="#">
+                <i class="fa-solid fa-wine-glass-empty me-2"></i>Nocturne Bistro
+            </a>
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                <i class="fa-solid fa-bars text-brand-gold"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link nav-brand-link" href="#s04-brand">品牌理念</a></li>
+                    <li class="nav-item"><a class="nav-link nav-brand-link" href="#s05-menu">特色佳餚</a></li>
+                    <li class="nav-item"><a class="nav-link nav-brand-link" href="#s06-team">主廚團隊</a></li>
+                    <li class="nav-item"><a class="nav-link nav-brand-link" href="#s09-environment">空間氛圍</a></li>
+                    <li class="nav-item"><a class="nav-link nav-brand-link" href="#s12-pricing">品鑑方案</a></li>
+                </ul>
+                <a href="#s13-reservation" class="btn btn-brand-gold ms-3 rounded-0 px-4">線上訂位</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section 3｜Hero 首頁主視覺 -->
+    <section id="s03-hero" class="hero-section d-flex align-items-center">
+        <div class="container text-center">
+            <h1 class="display-3 fw-bold text-brand-gold mb-4 wow animate__animated animate__zoomIn">夜幕下的微醺哲學</h1>
+            <p class="fs-5 text-brand-light mb-5 wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+                結合精緻法式料理與世界級珍稀酒藏，為您打造極致的感官饗宴。
+            </p>
+            <a href="#s05-menu" class="btn btn-outline-brand-gold btn-lg rounded-0 wow animate__animated animate__fadeInUp" data-wow-delay="0.6s">探索品酩菜單</a>
+        </div>
+    </section>
+
+    <!-- Section 4｜品牌理念 -->
+    <section id="s04-brand" class="py-5 section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 wow animate__animated animate__fadeInLeft">
+                    <div class="brand-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=800" alt="調酒師倒酒" class="img-fluid border-brand-gold">
+                    </div>
+                </div>
+                <div class="col-lg-6 px-lg-5 mt-4 mt-lg-0 wow animate__animated animate__fadeInRight">
+                    <h6 class="text-brand-burgundy fw-bold tracking-wide">BRAND STORY</h6>
+                    <h2 class="display-5 fw-bold text-brand-gold mb-4">每一杯酒，都是一個動人故事</h2>
+                    <p class="text-brand-muted lh-lg">
+                        夜韻（Nocturne）創立於 2023 年，我們深信完美的餐飲體驗來自於「餐」與「酒」的和諧共鳴。
+                        從產地直送的頂級食材，到由國際認證侍酒師精選的年份佳釀，我們在光影交錯的低調奢華空間中，
+                        為都市人提供一處能褪去疲憊、細細品味生活質感的靈魂庇護所。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5｜服務項目 (特色佳餚與調酒) -->
+    <section id="s05-menu" class="py-5 bg-brand-darker section-padding">
+        <div class="container">
+            <div class="text-center mb-5 wow animate__animated animate__fadeInUp">
+                <h6 class="text-brand-burgundy fw-bold tracking-wide">SIGNATURE</h6>
+                <h2 class="text-brand-gold fw-bold">人氣餐酒搭配</h2>
+            </div>
+            <div class="row g-4">
+                <!-- 餐點 1 -->
+                <div class="col-md-4 wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+                    <div class="brand-card">
+                        <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&q=80&w=600" alt="干貝" class="img-fluid">
+                        <div class="p-4 bg-brand-dark">
+                            <h4 class="text-brand-gold">北海道生食級干貝佐魚子醬</h4>
+                            <p class="text-brand-muted">搭配：法國夏布利白酒 (Chablis)</p>
+                            <span class="fs-5 fw-bold text-brand-light">$ 680</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 餐點 2 -->
+                <div class="col-md-4 wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+                    <div class="brand-card">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&q=80&w=600" alt="牛排" class="img-fluid">
+                        <div class="p-4 bg-brand-dark">
+                            <h4 class="text-brand-gold">日本 A5 和牛菲力佐松露醬</h4>
+                            <p class="text-brand-muted">搭配：波爾多左岸紅酒 (Bordeaux)</p>
+                            <span class="fs-5 fw-bold text-brand-light">$ 1,850</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 餐點 3 -->
+                <div class="col-md-4 wow animate__animated animate__fadeInUp" data-wow-delay="0.5s">
+                    <div class="brand-card">
+                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&q=80&w=600" alt="調酒" class="img-fluid">
+                        <div class="p-4 bg-brand-dark">
+                            <h4 class="text-brand-gold">Nocturne 經典煙燻老式特調</h4>
+                            <p class="text-brand-muted">基酒：麥卡倫 12 年雪莉桶</p>
+                            <span class="fs-5 fw-bold text-brand-light">$ 450</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6｜主廚與侍酒師團隊 -->
+    <section id="s06-team" class="py-5 section-padding">
+        <div class="container">
+            <div class="text-center mb-5 wow animate__animated animate__fadeInDown">
+                <h6 class="text-brand-burgundy fw-bold tracking-wide">OUR TEAM</h6>
+                <h2 class="text-brand-gold fw-bold">專業靈魂人物</h2>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0 wow animate__animated animate__fadeInLeft">
+                    <div class="team-card bg-brand-darker p-4 border-brand-burgundy">
+                        <i class="fa-solid fa-utensils fs-1 text-brand-gold mb-3"></i>
+                        <h3 class="text-brand-light">行政主廚 - Marcus Lin</h3>
+                        <p class="text-brand-muted">曾任職於法國米其林二星餐廳，擅長運用在地小農食材結合法式傳統烹調技法，為經典菜色注入現代藝術氣息。</p>
+                    </div>
+                </div>
+                <div class="col-md-6 wow animate__animated animate__fadeInRight">
+                    <div class="team-card bg-brand-darker p-4 border-brand-burgundy">
+                        <i class="fa-solid fa-wine-bottle fs-1 text-brand-gold mb-3"></i>
+                        <h3 class="text-brand-light">首席侍酒師 - Elena Chen</h3>
+                        <p class="text-brand-muted">擁有 WSET Level 4 認證，對舊世界與新世界葡萄酒皆有獨到見解，為每一道料理尋找最完美的液體伴侶。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7｜服務流程 (用餐體驗) -->
+    <section id="s07-process" class="py-5 bg-brand-darker section-padding">
+        <div class="container">
+            <div class="text-center mb-5 wow animate__animated animate__fadeInUp">
+                <h6 class="text-brand-burgundy fw-bold tracking-wide">EXPERIENCE</h6>
+                <h2 class="text-brand-gold fw-bold">極致用餐體驗流程</h2>
+            </div>
+            <div class="row text-center position-relative process-row">
+                <div class="col-md-3 wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+                    <div class="process-step">
+                        <div class="process-icon bg-brand-dark text-brand-gold border-brand-gold mx-auto mb-3">01</div>
+                        <h4 class="text-brand-light">專屬預約</h4>
+                        <p class="text-brand-muted">透過線上系統保留您的專屬座位與特殊需求。</p>
+                    </div>
+                </div>
+                <div class="col-md-3 wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+                    <div class="process-step">
+                        <div class="process-icon bg-brand-dark text-brand-gold border-brand-gold mx-auto mb-3">02</div>
+                        <h4 class="text-brand-light">尊榮迎賓</h4>
+                        <p class="text-brand-muted">入座即奉上迎賓香檳，洗滌城市繁雜喧囂。</p>
+                    </div>
+                </div>
+                <div class="col-md-3 wow animate__animated animate__fadeInUp" data-wow-delay="0.5s">
+                    <div class="process-step">
+                        <div class="process-icon bg-brand-dark text-brand-gold border-brand-gold mx-auto mb-3">03</div>
+                        <h4 class="text-brand-light">餐酒搭配</h4>
+                        <p class="text-brand-muted">侍酒師為您精準解說每一道菜與酒款的味覺故事。</p>
+                    </div>
+                </div>
+                <div class="col-md-3 wow animate__animated animate__fadeInUp" data-wow-delay="0.7s">
+                    <div class="process-step">
+                        <div class="process-icon bg-brand-dark text-brand-gold border-brand-gold mx-auto mb-3">04</div>
+                        <h4 class="text-brand-light">沉醉尾韻</h4>
+                        <p class="text-brand-muted">以精緻法式甜點與特調雪茄館結束完美的夜晚。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8｜優勢特色 -->
+    <section id="s08-features" class="py-5 section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-4 mb-4 mb-lg-0 text-center text-lg-start wow animate__animated animate__fadeInLeft">
+                    <h6 class="text-brand-burgundy fw-bold tracking-wide">FEATURES</h6>
+                    <h2 class="text-brand-gold fw-bold mb-4">為什麼選擇夜韻？</h2>
+                    <p class="text-brand-muted">我們不只是一家餐廳，更是一個推廣品味生活的藝文空間，以最高標準打造全方位的感官享受。</p>
+                </div>
+                <div class="col-lg-8">
+                    <div class="row g-4">
+                        <div class="col-md-6 wow animate__animated animate__zoomIn" data-wow-delay="0.1s">
+                            <div class="feature-box bg-brand-darker p-4 h-100">
+                                <i class="fa-solid fa-leaf text-brand-gold fs-2 mb-3"></i>
+                                <h4 class="text-brand-light">永續契作食材</h4>
+                                <p class="text-brand-muted">嚴選台灣在地無毒契作農產，實現從產地到餐桌的鮮美承諾。</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 wow animate__animated animate__zoomIn" data-wow-delay="0.3s">
+                            <div class="feature-box bg-brand-darker p-4 h-100">
+                                <i class="fa-solid fa-gem text-brand-gold fs-2 mb-3"></i>
+                                <h4 class="text-brand-light">私人溫控酒窖</h4>
+                                <p class="text-brand-muted">擁有超過 500 款稀有酒藏，由專業酒窖維持完美溫濕度。</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 wow animate__animated animate__zoomIn" data-wow-delay="0.5s">
+                            <div class="feature-box bg-brand-darker p-4 h-100">
+                                <i class="fa-solid fa-music text-brand-gold fs-2 mb-3"></i>
+                                <h4 class="text-brand-light">週末爵士現場</h4>
+                                <p class="text-brand-muted">每週五、六晚間邀請知名爵士樂團駐唱，營造紐約 Lounge 氛圍。</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 wow animate__animated animate__zoomIn" data-wow-delay="0.7s">
+                            <div class="feature-box bg-brand-darker p-4 h-100">
+                                <i class="fa-solid fa-crown text-brand-gold fs-2 mb-3"></i>
+                                <h4 class="text-brand-light">隱密 VIP 包廂</h4>
+                                <p class="text-brand-muted">備有獨立出入口的高級包廂，確保商務宴客與私人聚會的絕對隱私。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9｜環境介紹 -->
+    <section id="s09-environment" class="py-5 bg-brand-darker section-padding">
+        <div class="container text-center">
+            <h6 class="text-brand-burgundy fw-bold tracking-wide wow animate__animated animate__fadeInDown">ENVIRONMENT</h6>
+            <h2 class="text-brand-gold fw-bold mb-5 wow animate__animated animate__fadeInDown">優雅奢華空間</h2>
+            <div class="row g-2 align-items-stretch custom-gallery-grid">
+                <!-- 左側大圖 (吧台) -->
+                <div class="col-md-8 wow animate__animated animate__fadeInLeft">
+                    <div class="env-img-wrap h-100">
+                        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&q=80&w=1000" alt="大廳吧台" class="img-fluid w-100 h-100 gallery-img">
+                    </div>
+                </div>
+                <!-- 右側兩張小圖 -->
+                <div class="col-md-4 d-flex flex-column wow animate__animated animate__fadeInRight">
+                    <!-- 右上圖 (VIP包廂) -->
+                    <div class="env-img-wrap mb-2 flex-grow-1">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="VIP包廂" class="img-fluid w-100 h-100 gallery-img">
+                    </div>
+                    <!-- 右下圖 (藏酒與調酒) -->
+                    <div class="env-img-wrap flex-grow-1">
+                        <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&q=80&w=600" alt="特色調酒" class="img-fluid w-100 h-100 gallery-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10｜顧客見證 -->
+    <section id="s10-testimonials" class="py-5 section-padding">
+        <div class="container">
+            <div class="text-center mb-5 wow animate__animated animate__fadeInUp">
+                <h6 class="text-brand-burgundy fw-bold tracking-wide">TESTIMONIALS</h6>
+                <h2 class="text-brand-gold fw-bold">貴賓品鑑回饋</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+                    <div class="testimonial-card bg-brand-darker p-4 border-brand-muted">
+                        <div class="stars text-brand-gold mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-brand-muted fst-italic">「餐酒搭配令人驚豔，侍酒師完美掌握了和牛與紅酒的平衡，是台北商務宴客的頂級首選。」</p>
+                        <h6 class="text-brand-light mt-4">- 科技業 CEO 王先生</h6>
+                    </div>
+                </div>
+                <div class="col-md-4 wow animate__animated animate__fadeInUp" data-wow-delay="0.4s">
+                    <div class="testimonial-card bg-brand-darker p-4 border-brand-muted">
+                        <div class="stars text-brand-gold mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-brand-muted fst-italic">「調酒極具層次，環境舒適且隱密性極高。每個服務細節都能感受到品牌的用心與專業。」</p>
+                        <h6 class="text-brand-light mt-4">- 時尚雜誌總編 李小姐</h6>
+                    </div>
+                </div>
+                <div class="col-md-4 wow animate__animated animate__fadeInUp" data-wow-delay="0.6s">
+                    <div class="testimonial-card bg-brand-darker p-4 border-brand-muted">
+                        <div class="stars text-brand-gold mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <p class="text-brand-muted fst-italic">「生日包廂體驗無可挑剔，特製的甜點與專屬香檳服務，讓我們度過了一個難忘的夜晚。」</p>
+                        <h6 class="text-brand-light mt-4">- 顧客 陳醫師</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 11｜常見問題 FAQ -->
+    <section id="s11-faq" class="py-5 bg-brand-darker section-padding">
+        <div class="container">
+            <div class="text-center mb-5 wow animate__animated animate__fadeInDown">
+                <h6 class="text-brand-burgundy fw-bold tracking-wide">FAQ</h6>
+                <h2 class="text-brand-gold fw-bold">用餐常見問題</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 wow animate__animated animate__fadeInUp">
+                    <!-- 使用客製化的 Accordion 結構，避開 Bootstrap 預設配色 -->
+                    <div class="custom-accordion">
+                        <div class="faq-item border-bottom-brand py-3">
+                            <h5 class="text-brand-light mb-2"><i class="fa-solid fa-q text-brand-gold me-2"></i> 請問有服裝儀容的規定嗎 (Dress Code)？</h5>
+                            <p class="text-brand-muted mb-0 ps-4">為維持高質感的用餐環境，我們實施 Smart Casual (商務休閒) 規範。男士請避免穿著拖鞋、背心或短褲；女士請穿著優雅得體之服飾。</p>
+                        </div>
+                        <div class="faq-item border-bottom-brand py-3">
+                            <h5 class="text-brand-light mb-2"><i class="fa-solid fa-q text-brand-gold me-2"></i> 若自備酒水，開瓶費如何計算？</h5>
+                            <p class="text-brand-muted mb-0 ps-4">自備葡萄酒、香檳每瓶 (750ml) 開瓶費為 NT$ 1,000；烈酒每瓶開瓶費為 NT$ 1,500。若點用館內同等容量酒款一瓶，即可折抵一瓶開瓶費。</p>
+                        </div>
+                        <div class="faq-item border-bottom-brand py-3">
+                            <h5 class="text-brand-light mb-2"><i class="fa-solid fa-q text-brand-gold me-2"></i> 請問有提供素食或特殊飲食菜單嗎？</h5>
+                            <p class="text-brand-muted mb-0 ps-4">有的，我們提供精緻的蛋奶素及全素菜單。為確保食材準備完善，請務必於訂位時提前告知您的飲食禁忌。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 12｜收費方案 (品鑑套餐) -->
+    <section id="s12-pricing" class="py-5 section-padding">
+        <div class="container">
+            <div class="text-center mb-5 wow animate__animated animate__fadeInUp">
+                <h6 class="text-brand-burgundy fw-bold tracking-wide">TASTING MENU</h6>
+                <h2 class="text-brand-gold fw-bold">極致品鑑套餐</h2>
+                <p class="text-brand-muted">以下價格需另加 10% 服務費</p>
+            </div>
+            <div class="row justify-content-center g-4">
+                <div class="col-md-5 wow animate__animated animate__fadeInRight" data-wow-delay="0.2s">
+                    <div class="pricing-card bg-brand-darker border-brand-gold p-5 text-center h-100">
+                        <h3 class="text-brand-light mb-3">經典晚間套餐</h3>
+                        <div class="fs-1 fw-bold text-brand-gold mb-4">$ 2,880 <span class="fs-6 text-brand-muted fw-normal">/ 人</span></div>
+                        <ul class="list-unstyled text-brand-muted text-start lh-lg mb-4 mx-auto" style="max-width: 250px;">
+                            <li><i class="fa-solid fa-check text-brand-gold me-2"></i> 開胃小點三品</li>
+                            <li><i class="fa-solid fa-check text-brand-gold me-2"></i> 季節冷前菜</li>
+                            <li><i class="fa-solid fa-check text-brand-gold me-2"></i> 海鮮熱前菜</li>
+                            <li><i class="fa-solid fa-check text-brand-gold me-2"></i> 主廚嚴選主餐 (擇一)</li>
+                            <li><i class="fa-solid fa-check text-brand-gold me-2"></i> 法式手作甜點與茶飲</li>
+                        </ul>
+                        <a href="#s13-reservation" class="btn btn-outline-brand-gold w-100 rounded-0">立即預訂</a>
+                    </div>
+                </div>
+                <div class="col-md-5 wow animate__animated animate__fadeInLeft" data-wow-delay="0.4s">
+                    <div class="pricing-card bg-brand-dark border-brand-burgundy p-5 text-center h-100 position-relative">
+                        <div class="badge-brand-gold position-absolute top-0 start-50 translate-middle px-3 py-1">侍酒師推薦</div>
+                        <h3 class="text-brand-light mb-3 mt-2">尊爵餐酒搭配套餐</h3>
+                        <div class="fs-1 fw-bold text-brand-gold mb-4">$ 4,680 <span class="fs-6 text-brand-muted fw-normal">/ 人</span></div>
+                        <ul class="list-unstyled text-brand-muted text-start lh-lg mb-4 mx-auto" style="max-width: 250px;">
+                            <li><i class="fa-solid fa-check text-brand-gold me-2"></i> 包含經典晚間套餐全內容</li>
+                            <li><i class="fa-solid fa-wine-glass text-brand-burgundy me-2"></i> 迎賓頂級香檳乙杯</li>
+                            <li><i class="fa-solid fa-wine-glass text-brand-burgundy me-2"></i> 嚴選白葡萄酒乙杯</li>
+                            <li><i class="fa-solid fa-wine-glass text-brand-burgundy me-2"></i> 頂級紅葡萄酒兩杯</li>
+                            <li><i class="fa-solid fa-wine-glass text-brand-burgundy me-2"></i> 餐後甜白酒或特調</li>
+                        </ul>
+                        <a href="#s13-reservation" class="btn btn-brand-gold w-100 rounded-0">立即預訂</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 13｜預約表單 -->
+    <section id="s13-reservation" class="py-5 bg-brand-darker section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0 wow animate__animated animate__fadeInLeft">
+                    <h6 class="text-brand-burgundy fw-bold tracking-wide">RESERVATION</h6>
+                    <h2 class="text-brand-gold fw-bold mb-4">預約您的微醺之夜</h2>
+                    <p class="text-brand-muted mb-4">我們接受未來 30 天內的線上訂位。若需預訂 8 人以上之 VIP 包廂，請直接來電由專人為您服務。</p>
+                    <div class="d-flex align-items-center text-brand-light mb-3">
+                        <i class="fa-solid fa-phone fs-4 text-brand-gold me-3"></i>
+                        <span class="fs-5">02-2345-6789</span>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow animate__animated animate__fadeInRight">
+                    <form class="bg-brand-dark p-4 border-brand-muted custom-form">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label text-brand-gold">貴賓姓名</label>
+                                <input type="text" class="form-control brand-input" placeholder="請輸入姓名">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-brand-gold">聯絡電話</label>
+                                <input type="tel" class="form-control brand-input" placeholder="請輸入手機號碼">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-brand-gold">預約日期</label>
+                                <input type="date" class="form-control brand-input">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-brand-gold">用餐人數</label>
+                                <select class="form-select brand-input">
+                                    <option selected disabled>請選擇人數</option>
+                                    <option value="1">1 位</option>
+                                    <option value="2">2 位</option>
+                                    <option value="3">3 位</option>
+                                    <option value="4">4 位</option>
+                                    <option value="5">5 位以上 (將安排專人確認)</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-brand-gold">特殊需求或飲食禁忌</label>
+                                <textarea class="form-control brand-input" rows="3" placeholder="例如：慶生、結婚紀念日、不吃牛肉等..."></textarea>
+                            </div>
+                            <div class="col-12 text-end mt-4">
+                                <button type="button" class="btn btn-brand-gold rounded-0 px-5 py-2">確認送出預訂</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 14｜門市資訊 (地圖) -->
+    <section id="s14-location" class="py-5 section-padding">
+        <div class="container">
+            <div class="text-center mb-5 wow animate__animated animate__fadeInUp">
+                <h6 class="text-brand-burgundy fw-bold tracking-wide">LOCATION</h6>
+                <h2 class="text-brand-gold fw-bold">交通與門市位置</h2>
+            </div>
+            <div class="row g-4 align-items-center">
+                <div class="col-md-5 wow animate__animated animate__fadeInLeft">
+                    <h4 class="text-brand-light mb-3">Nocturne Bistro 台北旗艦店</h4>
+                    <p class="text-brand-muted"><i class="fa-solid fa-location-dot text-brand-gold me-2"></i> 台北市信義區松壽路 99 號 1 樓</p>
+                    <p class="text-brand-muted"><i class="fa-solid fa-subway text-brand-gold me-2"></i> 捷運市政府站 3 號出口，步行約 5 分鐘</p>
+                    <p class="text-brand-muted"><i class="fa-solid fa-car text-brand-gold me-2"></i> 附設專屬地下特約停車場及代客泊車服務</p>
+                </div>
+                <div class="col-md-7 wow animate__animated animate__fadeInRight">
+                    <!-- 地圖改為灰階濾鏡增加質感 -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3614.7035066961446!2d121.56193911500661!3d25.034255783972234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDAyJzAzLjMiTiAxMjHCsDMzJzUxLjEiRQ!5e0!3m2!1szh-TW!2stw!4v1620000000000!5m2!1szh-TW!2stw" width="100%" height="350" style="border:0; filter: grayscale(80%) contrast(1.2);" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 15｜Footer 頁尾 -->
+    <footer id="s15-footer" class="bg-brand-darker py-5 border-top-brand wow animate__animated animate__fadeIn">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h4 class="text-brand-gold fw-bold mb-3"><i class="fa-solid fa-wine-glass-empty me-2"></i>Nocturne Bistro</h4>
+                    <p class="text-brand-muted small">致力於結合法式極致烹調與世界級酒藏，在繁華都市中為您提供一隅品味生活的靈魂棲息地。</p>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0 text-md-center">
+                    <h5 class="text-brand-light mb-3">網站導覽</h5>
+                    <ul class="list-unstyled text-brand-muted small lh-lg">
+                        <li><a href="#s04-brand" class="text-brand-muted text-decoration-none hover-gold">品牌理念</a></li>
+                        <li><a href="#s05-menu" class="text-brand-muted text-decoration-none hover-gold">特色佳餚</a></li>
+                        <li><a href="#s11-faq" class="text-brand-muted text-decoration-none hover-gold">常見問題</a></li>
+                        <li><a href="#" class="text-brand-muted text-decoration-none hover-gold">隱私權政策</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <h5 class="text-brand-light mb-3">關注我們</h5>
+                    <div class="social-links-footer mb-3">
+                        <a href="#" class="btn btn-outline-brand-gold rounded-circle me-2"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="btn btn-outline-brand-gold rounded-circle me-2"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-brand-gold rounded-circle"><i class="fa-brands fa-line"></i></a>
+                    </div>
+                    <p class="text-brand-muted small mb-0">&copy; 2026 Nocturne Bistro. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- WOW.js -->
+    <script src="js/wow.min.js"></script>
+    <script>
+        // 初始化 WOW.js 動畫
+        new WOW({
+            boxClass: 'wow',
+            animateClass: 'animate__animated',
+            offset: 100, // 元素進入畫面多少像素後觸發
+            mobile: true,
+            live: true
+        }).init();
+    </script>
+</body>
+
+</html>

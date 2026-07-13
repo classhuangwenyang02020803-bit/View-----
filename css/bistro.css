@@ -1,0 +1,193 @@
+/* ============================================================
+   Nocturne Bistro 品牌專屬樣式表
+   採用高質感深色系、香檳金與勃根地紅作為點綴[cite: 1]
+============================================================ */
+
+:root {
+    /* 核心品牌色 */
+    --clr-gold: #D4AF37;        /* 香檳金：用於強調、按鈕、重點文字 */
+    --clr-gold-hover: #C5A028;  /* 香檳金 (Hover) */
+    --clr-burgundy: #800020;    /* 勃根地紅：用於小標題、圖示點綴 */
+    
+    /* 背景色與文字色 */
+    --clr-dark: #1A1A1A;        /* 深灰背景色 */
+    --clr-darker: #111111;      /* 更深的背景色，用於區塊交替 */
+    --clr-light: #FDFBF7;       /* 柔和白：用於主要文字 */
+    --clr-muted: #9E9E9E;       /* 灰色：用於次要文字 */
+    
+    /* 邊框色 */
+    --clr-border: #333333;
+}
+
+/* 全域設定 */
+body {
+    font-family: 'Helvetica Neue', Arial, 'Microsoft JhengHei', sans-serif;
+    background-color: var(--clr-dark);
+    color: var(--clr-light);
+    line-height: 1.6;
+}
+
+.section-padding {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.tracking-wide {
+    letter-spacing: 2px;
+}
+
+/* 覆蓋/新增 Bootstrap 背景色系 */
+.bg-brand-dark { background-color: var(--clr-dark) !important; }
+.bg-brand-darker { background-color: var(--clr-darker) !important; }
+
+/* 覆蓋/新增 Bootstrap 文字色系 */
+.text-brand-gold { color: var(--clr-gold) !important; }
+.text-brand-burgundy { color: var(--clr-burgundy) !important; }
+.text-brand-light { color: var(--clr-light) !important; }
+.text-brand-muted { color: var(--clr-muted) !important; }
+
+/* 邊框樣式 */
+.border-brand-gold { border: 1px solid var(--clr-gold) !important; }
+.border-brand-burgundy { border: 1px solid var(--clr-burgundy) !important; }
+.border-brand-muted { border: 1px solid var(--clr-border) !important; }
+.border-bottom-brand { border-bottom: 1px solid var(--clr-border) !important; }
+.border-top-brand { border-top: 1px solid var(--clr-border) !important; }
+
+/* 導覽列 (Navbar) */
+.nav-brand-link {
+    color: var(--clr-light) !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.nav-brand-link:hover {
+    color: var(--clr-gold) !important;
+}
+.custom-toggler {
+    border-color: var(--clr-gold);
+}
+
+/* 按鈕 (Button) */
+.btn-brand-gold {
+    background-color: var(--clr-gold);
+    color: var(--clr-darker);
+    border: 1px solid var(--clr-gold);
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+.btn-brand-gold:hover {
+    background-color: var(--clr-gold-hover);
+    color: var(--clr-darker);
+    border-color: var(--clr-gold-hover);
+}
+.btn-outline-brand-gold {
+    background-color: transparent;
+    color: var(--clr-gold);
+    border: 1px solid var(--clr-gold);
+    transition: all 0.3s ease;
+}
+.btn-outline-brand-gold:hover {
+    background-color: var(--clr-gold);
+    color: var(--clr-darker);
+}
+
+/* Hover 特效 */
+.hover-gold:hover {
+    color: var(--clr-gold) !important;
+}
+
+/* 主視覺 Hero 區塊 */
+#s03-hero {
+    height: 90vh;
+    background: linear-gradient(rgba(17, 17, 17, 0.7), rgba(17, 17, 17, 0.7)), url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=1920') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed; /* 視差滾動感 */
+}
+
+/* 卡片與圖片容器特效 */
+.brand-card, .team-card, .feature-box, .pricing-card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.brand-card:hover, .feature-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+.brand-img-wrapper {
+    position: relative;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.brand-img-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 20px;
+    right: -20px;
+    bottom: -20px;
+    left: 0;
+    border: 2px solid var(--clr-gold);
+    z-index: -1;
+}
+
+/* 流程區塊圖示 */
+.process-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.process-step {
+    position: relative;
+}
+/* 流程節點連結線 (限大螢幕顯示) */
+@media (min-width: 768px) {
+    .process-step::after {
+        content: '';
+        position: absolute;
+        top: 30px;
+        right: -50%;
+        width: 100%;
+        height: 1px;
+        background-color: var(--clr-border);
+        z-index: -1;
+    }
+    .col-md-3:last-child .process-step::after {
+        display: none;
+    }
+}
+
+/* 客製化表單 (Form) */
+.brand-input {
+    background-color: transparent !important;
+    border: 1px solid var(--clr-border) !important;
+    color: var(--clr-light) !important;
+    border-radius: 0;
+}
+.brand-input:focus {
+    border-color: var(--clr-gold) !important;
+    box-shadow: none !important;
+}
+.brand-input::placeholder {
+    color: #555 !important;
+}
+
+/* 標籤 Badge */
+.badge-brand-gold {
+    background-color: var(--clr-gold);
+    color: var(--clr-darker);
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* 空間相片 Hover */
+.env-img-wrap {
+    overflow: hidden;
+}
+.env-img-wrap img {
+    transition: transform 0.5s ease;
+}
+.env-img-wrap:hover img {
+    transform: scale(1.05);
+}
